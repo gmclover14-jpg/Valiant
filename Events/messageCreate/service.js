@@ -67,10 +67,10 @@ const container = new ContainerBuilder()
     .setPlaceholder('Our Services')
     .addOptions(
         { label: 'Clothing Order', value: 'clothing', emoji: `<:ClothingService2:1480741257511698563>` },
-        { label: 'Livery Order', value: 'livery', emoji: `<:car:1499672282564530258>` },
-        { label: 'Graphics Order', value: 'graphics', emoji: `<:Graphics:1461548737493995633>` },
-        { label: 'Discord Services', value: 'discord', emoji: `<:Bot:1515766155497705702>` },
-        { label: 'Photography Order', value: 'photography', emoji: `<:Photography:1461548735535251457>` }
+        { label: 'Livery Order', value: 'livery', emoji: `<:LiveryService:1517411749567922276>` },
+        { label: 'Graphics Order', value: 'graphics', emoji: `<:Palette:1517411854367064074>` },
+        { label: 'Discord Services', value: 'discord', emoji: `<:CodingService2:1480741313132630026>` },
+        { label: 'Photography Order', value: 'photography', emoji: `<:PhotographyService2:1517411933962240020>` }
     );
 
 const menuRow = new ActionRowBuilder().addComponents(service);
@@ -95,7 +95,7 @@ container.addActionRowComponents(menuRow)
                 .setStyle(ButtonStyle.Primary)
                 .setCustomId('status_button')
                 .setLabel('Order Status')
-                .setEmoji('<:ac_status:1497430091670618202>'),
+                .setEmoji('<:Clock1:1480741113756389598>'),
 
             new ButtonBuilder()
                 .setStyle(ButtonStyle.Link)
@@ -106,7 +106,7 @@ container.addActionRowComponents(menuRow)
                 .setStyle(ButtonStyle.Secondary)
                 .setCustomId('pricing')
                 .setLabel('Pricing')
-                .setEmoji('<:ac_status:1497430091670618202>')
+                .setEmoji('<:RobuxL:1481024248725241988>')
         )
     );
 
